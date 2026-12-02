@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find jobs - JSearch</title>
+  <meta name="description" content="Search and filter job vacancies by category, location, level, experience and salary.">
+  <link rel="icon" href="/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+  <main class="wrap page">
+    <form class="search-card" id="searchForm" role="search" style="margin:0 0 24px;grid-template-columns:2fr 1.2fr auto">
+      <div class="field"><input id="q" placeholder="Job title, skill or company" aria-label="Search"></div>
+      <div class="field"><input id="loc" placeholder="Location" aria-label="Location"></div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+
+    <div class="layout">
+      <aside class="card filters sticky" id="filters" aria-label="Filters"></aside>
+      <section>
+        <div class="row between" style="margin-bottom:14px">
+          <div><b id="count">Loading...</b> <span class="muted small" id="activeFilters"></span></div>
+          <div class="row"><label for="sort" style="margin:0">Sort</label>
+            <select id="sort" style="width:auto"><option value="latest">Featured first</option><option value="newest">Newest</option><option value="salary">Highest salary</option><option value="popular">Most viewed</option></select>
+          </div>
+        </div>
+        <div class="job-list" id="list"></div>
+        <div class="row" style="justify-content:center;margin-top:26px">
+          <button class="btn ghost sm" id="prev" type="button">&larr; Previous</button>
+          <span class="muted small" id="pageInfo"></span>
+          <button class="btn ghost sm" id="next" type="button">Next &rarr;</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/jobs.js"></script>
+</body>
+</html>

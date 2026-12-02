@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSearch - Find your next job</title>
+  <meta name="description" content="JSearch is a simple job portal: search vacancies by category and skill, build a profile, apply in one click and track every application.">
+  <link rel="icon" href="/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+
+  <header class="hero">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="wrap" style="position:relative;z-index:2">
+      <h1>Find work that fits <em>your skills</em>, not just your inbox.</h1>
+      <p class="lead">Build one profile, apply in a click and follow every application from "submitted" to "hired".</p>
+      <div class="hero-stats">
+        <div><b id="statJobs">0</b><span>open vacancies</span></div>
+        <div><b id="statCompanies">0</b><span>hiring companies</span></div>
+        <div><b id="statCats">0</b><span>categories</span></div>
+      </div>
+      <div class="quick" id="quick"></div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <form class="search-card" id="searchForm" role="search">
+      <div class="field"><input id="q" placeholder="Job title, skill or company" aria-label="Job title, skill or company"></div>
+      <div class="field"><input id="loc" placeholder="Location (e.g. Pokhara)" aria-label="Location"></div>
+      <div class="field"><select id="cat" aria-label="Category"><option value="">All categories</option></select></div>
+      <button class="btn" type="submit">Search jobs</button>
+    </form>
+  </div>
+
+  <main class="wrap">
+    <section class="section reveal">
+      <div class="section-head"><div><h2>Browse by category</h2><p>Pick a field and see what is open right now.</p></div></div>
+      <div class="cat-grid" id="cats"></div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head"><div><h2>Featured jobs</h2><p>Hand-picked vacancies from active employers.</p></div><a href="/jobs.html?featured=1">View all &rarr;</a></div>
+      <div class="job-grid" id="featured"></div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head"><div><h2>Latest jobs</h2><p>Fresh vacancies, newest first.</p></div><a href="/jobs.html?sort=newest">See all jobs &rarr;</a></div>
+      <div class="job-grid" id="latest"></div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head"><div><h2>Companies hiring now</h2></div></div>
+      <div class="cat-grid" id="companies"></div>
+    </section>
+
+    <section class="section">
+      <div class="card reveal" style="background:linear-gradient(135deg,#0f1b2d,#16255f);color:#fff;border:0;padding:34px">
+        <div class="row between">
+          <div style="max-width:32em"><h2 style="color:#fff">Hiring? Reach the right people faster.</h2><p style="color:#c9d3ec">Post a vacancy with the skills and education you need, then review complete applicant profiles with CVs in one dashboard.</p></div>
+          <a class="btn accent" href="/login.html?mode=register&role=employer">Post a vacancy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><h2>How it works</h2></div></div>
+      <div class="grid3">
+        <div class="card reveal"><div class="cat-card" style="border:0;padding:0;margin-bottom:10px"><span class="ic">1</span><b>Create your profile</b></div><p class="muted">Add your skills, education, experience and CV once. Your profile strength meter shows what is missing.</p></div>
+        <div class="card reveal d1" style="margin-top:0"><div class="cat-card" style="border:0;padding:0;margin-bottom:10px"><span class="ic">2</span><b>Search and apply</b></div><p class="muted">Filter by category, level, salary and experience, then apply with a short cover letter.</p></div>
+        <div class="card reveal d2" style="margin-top:0"><div class="cat-card" style="border:0;padding:0;margin-bottom:10px"><span class="ic">3</span><b>Track progress</b></div><p class="muted">Follow each application: under review, shortlisted, interview, hired.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply - JSearch</title>
+  <meta name="description" content="Apply for a vacancy with your profile and CV.">
+  <link rel="icon" href="/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+
+  <main class="wrap page" style="max-width:760px">
+    <h1 style="font-size:1.8rem">Apply for this job</h1>
+    <div id="main">
+      <div class="card" id="jobBox"></div>
+      <div id="warn"></div>
+      <div class="card"><h3>Your profile</h3><div id="profileBox"></div></div>
+      <form class="card" id="applyForm">
+        <h3>Application</h3>
+        <label for="cv">CV / Resume</label>
+        <p class="muted small" id="cvNow" style="margin:0 0 8px"></p>
+        <input id="cv" type="file" accept=".pdf,.doc,.docx">
+        <div class="grid2">
+          <div><label for="salary">Expected salary (NPR / month)</label><input id="salary" type="number" min="0"></div>
+          <div><label for="availability">Availability</label><select id="availability"></select></div>
+        </div>
+        <label for="cover">Cover letter <span class="muted small" id="coverCount">0/2000</span></label>
+        <textarea id="cover" rows="6" maxlength="2000" placeholder="Tell the employer why you are a good fit..."></textarea>
+        <div id="feeNote"></div>
+        <p style="margin-top:18px"><button class="btn" id="submitBtn" type="submit">Submit application</button></p>
+      </form>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/apply.js"></script>
+</body>
+</html>

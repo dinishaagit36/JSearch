@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile - JSearch</title>
+  <meta name="description" content="Manage your profile, skills, education and CV.">
+  <link rel="icon" href="/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+
+  <main class="wrap page">
+    <div id="welcome" class="notice hidden"></div>
+    <div class="layout" style="grid-template-columns:300px 1fr">
+      <aside id="left" class="sticky"></aside>
+      <section>
+        <form id="form" class="card"><h2 style="margin-top:0">Profile details</h2><div id="formBody"></div>
+          <p style="margin-top:22px"><button class="btn" id="saveBtn" type="submit">Save profile</button></p></form>
+        <form id="pwForm" class="card"><div id="pwCard"><h3>Change password</h3>
+          <div class="grid2"><div><label for="curPw">Current password</label><input id="curPw" type="password" autocomplete="current-password" required></div>
+          <div><label for="newPw">New password</label><input id="newPw" type="password" minlength="8" autocomplete="new-password" required></div></div>
+          <p><button class="btn ghost" type="submit">Update password</button></p></div></form>
+      </section>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/profile.js"></script>
+</body>
+</html>

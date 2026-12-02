@@ -1,0 +1,31 @@
+{
+  "name": "jsearch",
+  "version": "2.0.0",
+  "description": "JSearch - full-stack job portal (Express, MongoDB, vanilla JS) with QA documentation and automated tests",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "seed:reset": "node scripts/seed.js --reset",
+    "test": "node tests/run.js unit api",
+    "test:unit": "node tests/run.js unit",
+    "test:api": "node tests/run.js api"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.13.2",
+    "multer": "^2.0.0"
+  }
+}

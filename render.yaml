@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: jsearch
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false          # paste your Atlas connection string in the Render dashboard
+      - key: JWT_SECRET
+        generateValue: true
+      - key: APP_URL
+        sync: false          # e.g. https://jsearch.onrender.com
+      - key: ADMIN_EMAIL
+        value: admin@jsearch.local
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DEMO_MODE
+        value: "true"
+      - key: SEED_ON_START
+        value: "true"

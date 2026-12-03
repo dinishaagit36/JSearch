@@ -2,7 +2,7 @@
 
 A full-stack job portal inspired by Nepali job sites, built to be smaller and cleaner. Job seekers build a profile and apply with a CV; employers post vacancies; an admin moderates everything. Includes a documented QA package with automated, API and manual testing.
 
-**Live demo:** https://YOUR-APP.onrender.com _(replace after deploying; the free server sleeps, so the first load can take up to a minute)_
+**Live demo:** https://jsearch-project.onrender.com
 **QA package:** [docs/qa](docs/qa/README.md) - **Author:** Dinisha Gnyawali
 
 **Tech stack:** Node.js, Express 5, MongoDB (Mongoose), vanilla JavaScript front end, JWT cookie auth, `node:test`, Postman, GitHub Actions, Render + MongoDB Atlas.
